@@ -1,0 +1,1 @@
+# List of Races approved by the Hawthorne Guild
