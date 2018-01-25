@@ -9,7 +9,7 @@ Welcome to the hawthorne-docs wiki!
 
 ## Rules
 
- - [Homebrew Item List](../homebrew)
+ - [Homebrew Item List](../Homebrew-Item-List)
 
 ## Lore
 
