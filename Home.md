@@ -4,12 +4,12 @@ Welcome to the hawthorne-docs wiki!
 
 ## Character Creation
 
- - [List of Guild approved Classes](/classes)
- - [List of Guild approved Races](/races)
+ - [List of Guild approved Classes](classes)
+ - [List of Guild approved Races](races)
 
 ## Rules
 
- - [Homebrew Item List](/Homebrew-Item-List)
+ - [Homebrew Item List](Homebrew-Item-List)
 
 ## Lore
 
